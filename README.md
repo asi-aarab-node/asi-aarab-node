@@ -8,10 +8,16 @@
 
 <h1 align="center">AARAB</h1>
 
-<h3 align="center">Autonomous AI Research Agent Bot</h3>
+<h3 align="center">Autonomous Research &amp; Intelligence</h3>
 
 <p align="center">
   <strong>Research · Reasoning · Knowledge · Intelligence</strong>
+</p>
+
+<p align="center">
+  <img src="./brand-assets/aarab/aarab-logo-primary.svg"
+       alt="AARAB — Autonomous Research and Intelligence"
+       width="500" />
 </p>
 
 <p align="center">
@@ -30,6 +36,10 @@ AARAB is designed to support autonomous research, information discovery, knowled
 It represents the research-oriented intelligence layer of the Arybit ecosystem — connecting computational capabilities, knowledge systems, AI agents, research workflows, and specialized intelligence applications.
 
 AARAB is not positioned as a conventional chatbot. It represents an evolving autonomous intelligence architecture built to investigate, understand, reason, synthesize, and assist in solving complex problems.
+
+The AARAB identity uses an open hexagonal research lattice with connected
+sources and a centralized synthesis core. It represents distributed
+discovery converging through analytical reasoning and knowledge synthesis.
 
 ---
 
@@ -114,6 +124,17 @@ AARAB is part of the Arybit Super Intelligence ecosystem.
 | **DIOS Trust Portal** | Intelligence validation, trust and verification workflows |
 
 These systems represent interconnected architectural components, with their integration and capabilities evolving through ongoing engineering development.
+
+## Brand Assets
+
+The official AARAB identity includes primary, horizontal, vertical,
+wordmark, symbol, app icon, and reversed logo variants.
+
+- [AARAB brand assets](./brand-assets/aarab/)
+- [Brand guidelines](./brand-assets/documentation/brand-guidelines.md)
+- [Logo usage](./brand-assets/documentation/logo-usage.md)
+- [Colour palette](./brand-assets/documentation/colour-palette.md)
+- [AETHER, AION &amp; AARAB comparison](./brand-assets/documentation/brand-comparison.svg)
 
 ---
 

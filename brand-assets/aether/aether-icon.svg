@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1"
+     width="64" height="64" viewBox="0 0 120 120">
+  <title>ARYBIT AETHER app icon</title>
+  <desc>AETHER's open hexagonal framework connects six distributed nodes through a shared structural core.</desc>
+<g id="aether-symbol">
+  <g id="aether-network" fill="none" stroke="#32062E" stroke-width="6"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 12 101.6 36v48L60 108 18.4 84V36Z"/>
+    <path d="M60 12v28m41.6-4L77 50m24.6 34L77 70M60 108V80M18.4 84 43 70M18.4 36 43 50"/>
+    <path d="m60 40 17 10v20L60 80 43 70V50Z" stroke="#4A0A3F"/>
+  </g>
+  <g id="aether-nodes" stroke="none">
+    <path d="m60 5 6 7-6 7-6-7Zm47 27 8 4v8l-8 4-7-8Zm0 44 8 4v8l-8 4-7-8ZM60 101l6 7-6 7-6-7Zm-47-25 7 8-7 8-8-4v-8Zm0-44 8 4v8l-8 4-8-4v-8Z"
+          fill="#4D0850"/>
+    <circle cx="60" cy="60" r="5" fill="#32062E"/>
+  </g></g>
+</svg>

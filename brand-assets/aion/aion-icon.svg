@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1"
+     width="64" height="64" viewBox="0 0 120 120">
+  <title>ARYBIT AION app icon</title>
+  <desc>AION's faceted engine core draws three precise processing paths into a concentrated computational center.</desc>
+<g id="aion-symbol">
+  <g id="aion-engine" fill="none" stroke="#32062E" stroke-width="6"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 9 103 34v52l-43 25L17 86V34Z"/>
+    <path d="M17 34h17l13 17m56-17H86L73 51M103 86H84L72 72M17 86h19l12-14M60 111V87"/>
+    <path d="m48 51 12-7 12 7v18l-12 7-12-7Z" fill="#4A0A3F" stroke="#4A0A3F"/>
+    <path d="m54 60 6-4 6 4v5l-6 4-6-4Z" fill="#4D0850" stroke="#4D0850" stroke-width="2"/>
+  </g>
+  <g id="aion-inputs" fill="#4D0850" stroke="none">
+    <path d="m13 29 5 3v6l-5 3-5-3v-6Zm94 0 5 3v6l-5 3-5-3v-6Zm0 47 5 3v6l-5 3-5-3v-6ZM60 105l5 3v6l-5 3-5-3v-6Z"/>
+  </g></g>
+</svg>
